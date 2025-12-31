@@ -2,83 +2,136 @@
     font-family: 'Roboto', sans-serif;
 }
 
-.header {
-    max-width: 1200px;
+body {
+    background-color: white;
+}
+
+.header, .hero, .info, .quote, .footer, .alert{
+    max-width: 992px;
     margin: auto;
 }
 
 button {
-    padding: 12px, 24px;
+    padding: 8px 12px;
     border-radius: 4px;
     background-color: #3882F6;
     color: white;
     border-width: 0px;
+    max-width: 120px;
 }
 
 h1 {
     font-size: 48px;
     font-weight: 900;
     color: #F9FAF8;
+    margin: 0;
 }
 
 h2 {
     font-size: 36px;
     font-weight: 900;
     color: #1F2937;
+    text-align: center;
+    margin: 0;
+}
+
+.w-text {
+    font-size: 18px;
+    color: #E5E7EB;
+    margin: 0;
 }
 
 .header_container {
-    padding: 48px, 60px, 48px, 60px;
+    padding: 24px 24px;
     background-color: #1F2937;
 }
 
 .header {
     display: flex;
     flex-direction: row;
-    row-gap: 24px;
+    gap: 24px;
     justify-content: space-between;
 }
 
 .h-logo {
-    max-width: 360px;
-    aspect-ratio: 6/1;
-    
+    max-width: 160px;
+    aspect-ratio: 3/1;
+    vertical-align: middle;
 }
 
 .h-links {
-
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    width: fit-content;
+    gap: 24px;
+    padding: 0;
+    margin: 0;
+    vertical-align: middle;
+    align-items: center;
+    list-style: none;
 }
 
-.h-link {
+.lih-link {
+    color: #E5E7EB;
+    list-style: none;
+    height: fit-content;
+    vertical-align: middle;
+}
 
+.hero-container {
+    background-color: #1F2937;
 }
 
 .hero {
-
+    padding: 80px 24px;
+    display: flex;
+    flex-direction: row;
+    gap: 48px;
 }
 
-.herp-content {
-
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
 .hero-img {
-
+    max-width: 500px;
+    aspect-ratio: 12/7;
+    vertical-align: middle;
 }
 
 .info {
-
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    padding: 48px 24px;
 }
 
 .i-container {
-
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 48px;
 }
 
 .i-card {
-
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
 .i-img {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    border: 4px solid #3882F6;
+    border-radius: 20px;
+}
 
+
+.quote-container {
+    background-color: #E5E7EB;
 }
 
 .quote {
@@ -101,8 +154,10 @@ h2 {
 
 }
 
-.footer {
-
+.footer-container {
+    background-color: #1F2937;
 }
 
-.footer, .hero 
+.footer {
+    padding: 24px 24px;
+}
