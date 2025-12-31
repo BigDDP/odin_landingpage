@@ -2,8 +2,13 @@
     font-family: 'Roboto', sans-serif;
 }
 
+.header {
+    max-width: 1200px;
+    margin: auto;
+}
+
 button {
-    padding: 4, 8;
+    padding: 12px, 24px;
     border-radius: 4px;
     background-color: #3882F6;
     color: white;
@@ -11,19 +16,33 @@ button {
 }
 
 h1 {
-
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
 }
 
 h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+}
 
+.header_container {
+    padding: 48px, 60px, 48px, 60px;
+    background-color: #1F2937;
 }
 
 .header {
-
+    display: flex;
+    flex-direction: row;
+    row-gap: 24px;
+    justify-content: space-between;
 }
 
 .h-logo {
-
+    max-width: 360px;
+    aspect-ratio: 6/1;
+    
 }
 
 .h-links {
