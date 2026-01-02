@@ -4,6 +4,7 @@
 
 body {
     background-color: white;
+    margin: 0;
 }
 
 .header, .hero, .info, .quote, .footer, .alert{
@@ -12,12 +13,15 @@ body {
 }
 
 button {
-    padding: 8px 12px;
-    border-radius: 4px;
+    padding: 6px 12px;
+    border-radius: 8px;
     background-color: #3882F6;
     color: white;
     border-width: 0px;
-    max-width: 120px;
+    width: 120px;
+    height: fit-content;
+    font-size: 18px;
+
 }
 
 h1 {
@@ -84,7 +88,7 @@ h2 {
 }
 
 .hero {
-    padding: 80px 24px;
+    padding: 120px 24px;
     display: flex;
     flex-direction: row;
     gap: 48px;
@@ -113,7 +117,7 @@ h2 {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    gap: 48px;
+    gap: 60px;
 }
 
 .i-card {
@@ -135,23 +139,57 @@ h2 {
 }
 
 .quote {
-
+    display: flex;
+    flex-direction: column;
+    padding: 120px 24px;
+    gap: 24px;
 }
 
 .q-text {
-
+    margin: 0;
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2937;
 }
 
 .q-name {
+    margin: 0;
+    text-align: right;
+    font-size: 24px;
+}
 
+.alert-container {
+    padding: 120px 24px;
 }
 
 .alert {
-
+    padding: 48px 120px;
+    border-radius: 8px;
+    background-color: #3882F6;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .a-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
 
+.a-text-h2 {
+    margin: 0;
+    color: #E5E7EB;
+    font-size: 24px;
+    text-align: left;
+}
+
+.a-text-p {
+    margin: 0;
+    color: #E5E7EB;
+    font-size: 16px;
+    text-align: left;
 }
 
 .footer-container {
